@@ -23,7 +23,7 @@ python re was skipped: '(a+)+b' is flagged, python's re is a
 backtracking engine, and the input is over 24 characters.
 ```
 
-- **217 tests**, Python 3.10–3.12, standard library only
+- **217 tests**, Python 3.11–3.14, standard library only
 - Every engine is checked against Python's own `re` on 60 hand-picked cases and
   600 randomly generated patterns
 - A static check for the pattern shapes that cause almost all reported ReDoS
