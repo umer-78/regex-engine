@@ -1,15 +1,20 @@
-# rex: regular expression engine
+# Rex: a regular expression engine
 
 [![CI](https://github.com/umer-78/regex-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/umer-78/regex-engine/actions/workflows/ci.yml)
 
-[![Rex: the live demo](.github/preview.jpg)](https://umer-78.github.io/regex-engine/)
+[![A pattern laid out as a model railway, with trains on its branches](.github/preview.jpg)](https://umer-78.github.io/regex-engine/)
 
-**Live demo:** https://umer-78.github.io/regex-engine/
+**Try it:** https://umer-78.github.io/regex-engine/
 
-A regular expression engine written from scratch in Python with no
-dependencies: a parser, a backtracking matcher, Thompson's NFA simulation, and a
-lazy DFA — four engines over one pattern, so the thing every ReDoS advisory is
-about can be measured instead of described.
+A regular expression engine written from scratch in Python with no dependencies:
+a parser, a backtracking matcher, Thompson's simulation and a lazy DFA. Four
+engines over one pattern, so the thing every ReDoS advisory is about can be
+measured instead of described, and a finder that works out the exact text that
+makes a pattern hang.
+
+On the page the same engines run in the browser and the pattern is a model
+railway. Send one train, which backs up at every dead end, or a train down every
+branch, and compare the work.
 
 ```
 $ rex match '(a+)+b' 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
@@ -23,10 +28,10 @@ python re was skipped: '(a+)+b' is flagged, python's re is a
 backtracking engine, and the input is over 24 characters.
 ```
 
-- **217 tests**, Python 3.11–3.14, standard library only
+- **262 tests**, Python 3.11 to 3.14, standard library only, typed
 - Every engine is checked against Python's own `re` on 60 hand-picked cases and
   600 randomly generated patterns
-- A static check for the pattern shapes that cause almost all reported ReDoS
+- `rex attack` finds the text that makes a pattern explode, and runs it to prove it
 
 ## Quick start
 
@@ -34,12 +39,13 @@ backtracking engine, and the input is over 24 characters.
 git clone https://github.com/umer-78/regex-engine.git
 cd regex-engine
 pip install -e ".[dev]"
-pytest -q                              # 217 tests
+pytest -q                              # 262 tests
 
 rex match   'a+b' 'xaaab'
 rex groups  '(\w+)@(\w+)' 'mail user@example now'
 rex compile 'a(b|c)*d'
 rex check   '(a+)+b' '^\w+@\w+\.\w+$'
+rex attack  '(a+)+b' '\s+$'
 rex redos   --stdlib
 rex bench
 ```
@@ -153,11 +159,48 @@ Two honest limits, both stated by the tool itself:
 - It tells you a pattern *can* explode, not that any particular input will.
   `^(\s*\w+)+$` is flagged and is the classic vulnerable pattern — but it is
   linear against `"a b a b …!"` and exponential against `"aaaa…!"`. Finding the
-  input is a separate problem.
+  input is the next section.
 
 The measurements back the flags. Over the patterns in the test suite, every
 flagged one grows at ≥1.9× per character on its worst input and every unflagged
 one stays under 1.2×.
+
+## Finding the input that does it
+
+```
+$ rex attack '^(([a-z])+.)+[A-Z]([a-z])+$' '\s+$' '^\w+@\w+\.\w+$'
+JAMS  ^(([a-z])+.)+[A-Z]([a-z])+$
+        every extra character multiplies the work by 1.62
+        input  'a0a' + 'a' * n
+        proof  22 characters cost 158,466 steps; the automaton needs 629
+        try    'a0aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+SLOW  \s+$
+        the work grows with the length to the power 2.0
+        input  ' ' * n + '0'
+        proof  140 characters cost 29,754 steps; the automaton needs 1,411
+safe  ^\w+@\w+\.\w+$
+        no input found that costs more than its length suggests
+```
+
+The search is over the automaton, not over texts:
+
+- **Exponential** means some position can be left and reached again on the same word
+  in two different ways, so every repeat of the word doubles the routes. That is a
+  walk over *pairs* of positions, and breadth-first search returns the shortest word.
+- **Polynomial** means two positions can each go round on a word that also leads from
+  the first to the second: a walk over *triples*. An unanchored search counts as a
+  position of its own, which is why `\s+$` is quadratic with only one repeat in it.
+- **It has to fail.** `(a|a)*` is as ambiguous as a pattern gets and never hurts
+  anyone, because it always matches. So the last step looks for an ending that makes
+  the whole text fail, and a pattern without one is reported as safe.
+
+Then the backtracking engine runs the text at growing lengths, and an answer it does
+not confirm is thrown away. The growth rates come out where theory puts them: 2.00
+for two routes per character, and the golden ratio, 1.618, for `(a|aa)+$`. A test
+tries every text of up to eight characters against fifty generated patterns to check
+that nothing exponential gets past the finder.
+
+`rex attack` exits with 1 when a pattern jams, so it can guard a build.
 
 ## The lazy DFA wins until its states stop being reused
 
@@ -239,15 +282,21 @@ src/regexengine/
   thompson.py    the parallel simulation, and Pike's version with captures
   dfa.py         the lazy DFA, and what its cache costs
   safety.py      the static check, with its limits stated
-  cli.py         match, groups, compile, check, redos, bench
-tests/           217 tests
+  attack.py      the input that makes a pattern explode, found and measured
+  cli.py         match, groups, compile, check, attack, redos, bench
+tests/           262 tests
+docs/            the page
+  rex.js         the engines again, in JavaScript
+  track.js       a pattern laid out as track: points only, no drawing
+  railway.js     the 3D railway; flat.js draws the same track without 3D
+tests/web/       13 tests of the page's own code
 ```
 
 ## Tests
 
 ```
 $ pytest -q
-217 passed
+262 passed
 ```
 
 The suite is built around one idea: **Python's `re` is the reference**. Sixty
@@ -257,6 +306,17 @@ which is the test that found the `$` bug. On top of that sit the measurements:
 the two closed forms for step counts, the flagged-versus-safe growth rates, and
 the capture groups compared against `re`'s group by group.
 
+The page has its own copy of the engines, so it could drift. `tests/web/engine.json`
+holds what the Python engines answer for 119 patterns, with their step counts and
+attacks. The JavaScript is tested against that file, and a Python test fails when the
+file is out of date.
+
+```
+$ node --test "tests/web/*.test.mjs"
+13 passed
+```
+
 ## Licence
 
-MIT.
+MIT. The page uses [three.js](https://threejs.org) (MIT) and the typefaces Archivo and
+Sometype Mono (SIL Open Font License, `docs/fonts/OFL.txt`).

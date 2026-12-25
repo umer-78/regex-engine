@@ -180,7 +180,9 @@ def disassemble(program: list[Instruction]) -> str:
         if instruction.op == "char":
             body = f"char {instruction.char!r}"
         elif instruction.op == "class":
-            inside = "".join(f"{low}-{high}" for low, high in instruction.ranges)
+            # repr, because `\s` holds a newline and would otherwise break the listing in two
+            inside = "".join(repr(low)[1:-1] if low == high else f"{repr(low)[1:-1]}-{repr(high)[1:-1]}"
+                             for low, high in instruction.ranges)
             body = f"class {'^' if instruction.negated else ''}[{inside}]"
         elif instruction.op == "split":
             body = f"split {instruction.x}, {instruction.y}"
