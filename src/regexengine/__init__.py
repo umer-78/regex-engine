@@ -1,6 +1,7 @@
 """A regular expression engine from scratch: parser, backtracking matcher,
 Thompson NFA simulation and a lazy DFA."""
 
+from .attack import Attack, find_attack
 from .backtrack import Backtracking, StepLimit
 from .dfa import LazyDFA
 from .program import compile_pattern, disassemble
@@ -9,10 +10,10 @@ from .syntax import RegexError, parse
 from .thompson import Pike, Thompson
 
 __all__ = [
-    "Backtracking", "Finding", "LazyDFA", "Pike", "RegexError", "StepLimit",
-    "Thompson", "analyse", "compile_pattern", "disassemble", "parse",
+    "Attack", "Backtracking", "Finding", "LazyDFA", "Pike", "RegexError", "StepLimit",
+    "Thompson", "analyse", "compile_pattern", "disassemble", "find_attack", "parse",
 ]
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 
 def matches(pattern: str, text: str) -> bool:

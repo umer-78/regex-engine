@@ -9,6 +9,7 @@ import sys
 import time
 
 from . import __version__
+from .attack import find_attack
 from .backtrack import Backtracking, StepLimit
 from .dfa import LazyDFA
 from .program import compile_pattern, disassemble
@@ -39,6 +40,11 @@ def build_parser() -> argparse.ArgumentParser:
 
     check = sub.add_parser("check", help="look for shapes that can make backtracking explode")
     check.add_argument("pattern", nargs="+")
+
+    attack = sub.add_parser("attack", help="find the input that makes a pattern explode, and prove it")
+    attack.add_argument("pattern", nargs="+")
+    attack.add_argument("--budget", type=int, default=200_000,
+                        help="steps the backtracking engine may spend proving each input")
 
     redos = sub.add_parser("redos", help="measure how the backtracking cost grows")
     redos.add_argument("pattern", nargs="?", default="(a+)+b")
@@ -93,9 +99,12 @@ def _run(argv: list[str] | None) -> int:
                 print(f"        {finding.kind}")
                 print(f"        {finding.detail}")
         print("\nThis is a heuristic over the pattern's shape. It says a pattern *can*")
-        print("explode on some input; finding that input is a separate problem. None")
+        print("explode on some input; `rex attack` looks for that input and runs it. None")
         print("of these shapes cost the automaton engines anything.")
         return worst
+
+    if args.cmd == "attack":
+        return attack(args)
 
     if args.cmd == "redos":
         return redos(args)
@@ -160,6 +169,31 @@ def _run(argv: list[str] | None) -> int:
 
     print(f"\nall engines agree: {len(set(results.values())) == 1}")
     return 0
+
+
+def attack(args) -> int:
+    worst = 0
+    for pattern in args.pattern:
+        found = find_attack(pattern, budget=args.budget)
+        if not found:
+            print(f"safe  {pattern}\n        no input found that costs more than its length suggests")
+            continue
+        text = found.text(1 + 30 // len(found.pump))
+        nfa = Thompson(pattern)
+        nfa.matches(found.text(1 + (found.lengths[-1] - len(found.prefix)) // len(found.pump)))
+        if found.kind == "exponential":
+            worst = 1
+            print(f"JAMS  {pattern}\n        every extra character multiplies the work by {found.growth:.2f}")
+        else:
+            print(f"SLOW  {pattern}\n        the work grows with the length to the power {found.degree:.1f}")
+        parts = [repr(found.prefix)] if found.prefix else []
+        parts += [f"{found.pump!r} * n"] + ([repr(found.suffix)] if found.suffix else [])
+        print(f"        input  {' + '.join(parts)}")
+        print(f"        proof  {found.lengths[-1]} characters cost {found.steps[-1]:,} steps; "
+              f"the automaton needs {nfa.trace.steps:,}")
+        if found.kind == "exponential":
+            print(f"        try    {text!r}")
+    return worst
 
 
 def redos(args) -> int:
