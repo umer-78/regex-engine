@@ -1,0 +1,4984 @@
+[
+{
+"pattern": "",
+"program": 1,
+"runs": [
+{
+"text": "",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 1
+},
+{
+"text": "a",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+},
+{
+"text": "abc",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+},
+{
+"text": "xaab",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+},
+{
+"text": "cat hotdog",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+},
+{
+"text": "2026-01-31",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+},
+{
+"text": "mail me@example.com",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+},
+{
+"text": "a b  ",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+},
+{
+"text": "accbd",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+},
+{
+"text": "colour",
+"match": [
+0,
+0
+],
+"steps": 1,
+"nfa": 2
+}
+],
+"attack": null
+},
+{
+"pattern": "a",
+"program": 2,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 1,
+"nfa": 1
+},
+{
+"text": "a",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 4
+},
+{
+"text": "abc",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 6
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "xaab",
+"match": [
+1,
+2
+],
+"steps": 2,
+"nfa": 9
+},
+{
+"text": "cat hotdog",
+"match": [
+1,
+2
+],
+"steps": 2,
+"nfa": 8
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 11,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": [
+1,
+2
+],
+"steps": 2,
+"nfa": 8
+},
+{
+"text": "a b  ",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 6
+},
+{
+"text": "accbd",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 6
+},
+{
+"text": "colour",
+"match": null,
+"steps": 7,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "abc",
+"program": 4,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 2,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 5,
+"nfa": 4
+},
+{
+"text": "abc",
+"match": [
+0,
+3
+],
+"steps": 4,
+"nfa": 12
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 20,
+"nfa": 24
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 13,
+"nfa": 14
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 23,
+"nfa": 23
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 22,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 42,
+"nfa": 43
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 13,
+"nfa": 13
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 13,
+"nfa": 13
+},
+{
+"text": "colour",
+"match": null,
+"steps": 14,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "a|b",
+"program": 5,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 3,
+"nfa": 3
+},
+{
+"text": "a",
+"match": [
+0,
+1
+],
+"steps": 2,
+"nfa": 11
+},
+{
+"text": "abc",
+"match": [
+0,
+1
+],
+"steps": 2,
+"nfa": 17
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+1
+],
+"steps": 2,
+"nfa": 18
+},
+{
+"text": "xaab",
+"match": [
+1,
+2
+],
+"steps": 5,
+"nfa": 24
+},
+{
+"text": "cat hotdog",
+"match": [
+1,
+2
+],
+"steps": 5,
+"nfa": 22
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 33,
+"nfa": 63
+},
+{
+"text": "mail me@example.com",
+"match": [
+1,
+2
+],
+"steps": 5,
+"nfa": 22
+},
+{
+"text": "a b  ",
+"match": [
+0,
+1
+],
+"steps": 2,
+"nfa": 16
+},
+{
+"text": "accbd",
+"match": [
+0,
+1
+],
+"steps": 2,
+"nfa": 16
+},
+{
+"text": "colour",
+"match": null,
+"steps": 21,
+"nfa": 39
+}
+],
+"attack": null
+},
+{
+"pattern": "cat|dog",
+"program": 9,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 5,
+"nfa": 3
+},
+{
+"text": "a",
+"match": null,
+"steps": 10,
+"nfa": 9
+},
+{
+"text": "abc",
+"match": null,
+"steps": 21,
+"nfa": 22
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 35,
+"nfa": 39
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 25,
+"nfa": 27
+},
+{
+"text": "cat hotdog",
+"match": [
+0,
+3
+],
+"steps": 5,
+"nfa": 32
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 55,
+"nfa": 63
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 101,
+"nfa": 119
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 30,
+"nfa": 33
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 33,
+"nfa": 38
+},
+{
+"text": "colour",
+"match": null,
+"steps": 36,
+"nfa": 41
+}
+],
+"attack": null
+},
+{
+"pattern": "a*",
+"program": 4,
+"runs": [
+{
+"text": "",
+"match": [
+0,
+0
+],
+"steps": 3,
+"nfa": 3
+},
+{
+"text": "a",
+"match": [
+0,
+1
+],
+"steps": 5,
+"nfa": 10
+},
+{
+"text": "abc",
+"match": [
+0,
+1
+],
+"steps": 5,
+"nfa": 10
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+6
+],
+"steps": 15,
+"nfa": 10
+},
+{
+"text": "xaab",
+"match": [
+0,
+0
+],
+"steps": 3,
+"nfa": 6
+},
+{
+"text": "cat hotdog",
+"match": [
+0,
+0
+],
+"steps": 3,
+"nfa": 6
+},
+{
+"text": "2026-01-31",
+"match": [
+0,
+0
+],
+"steps": 3,
+"nfa": 6
+},
+{
+"text": "mail me@example.com",
+"match": [
+0,
+0
+],
+"steps": 3,
+"nfa": 6
+},
+{
+"text": "a b  ",
+"match": [
+0,
+1
+],
+"steps": 5,
+"nfa": 10
+},
+{
+"text": "accbd",
+"match": [
+0,
+1
+],
+"steps": 5,
+"nfa": 10
+},
+{
+"text": "colour",
+"match": [
+0,
+0
+],
+"steps": 3,
+"nfa": 6
+}
+],
+"attack": null
+},
+{
+"pattern": "a+b",
+"program": 6,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 4,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 11,
+"nfa": 6
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 7,
+"nfa": 14
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 91,
+"nfa": 55
+},
+{
+"text": "xaab",
+"match": [
+1,
+4
+],
+"steps": 13,
+"nfa": 24
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 47,
+"nfa": 27
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 44,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 86,
+"nfa": 51
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 27,
+"nfa": 17
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 27,
+"nfa": 17
+},
+{
+"text": "colour",
+"match": null,
+"steps": 28,
+"nfa": 13
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "a",
+"suffix": "",
+"steps": [
+21,
+50,
+116,
+246,
+531,
+1161,
+2624,
+5921,
+13206
+]
+}
+},
+{
+"pattern": "a?b",
+"program": 4,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 5,
+"nfa": 3
+},
+{
+"text": "a",
+"match": null,
+"steps": 12,
+"nfa": 9
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 6,
+"nfa": 20
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 47,
+"nfa": 39
+},
+{
+"text": "xaab",
+"match": [
+2,
+4
+],
+"steps": 18,
+"nfa": 28
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 57,
+"nfa": 63
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 55,
+"nfa": 63
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 104,
+"nfa": 117
+},
+{
+"text": "a b  ",
+"match": [
+2,
+3
+],
+"steps": 17,
+"nfa": 26
+},
+{
+"text": "accbd",
+"match": [
+3,
+4
+],
+"steps": 22,
+"nfa": 32
+},
+{
+"text": "colour",
+"match": null,
+"steps": 35,
+"nfa": 39
+}
+],
+"attack": null
+},
+{
+"pattern": "a{2,3}",
+"program": 5,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 3,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 8,
+"nfa": 4
+},
+{
+"text": "abc",
+"match": null,
+"steps": 14,
+"nfa": 9
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+3
+],
+"steps": 8,
+"nfa": 20
+},
+{
+"text": "xaab",
+"match": [
+1,
+3
+],
+"steps": 10,
+"nfa": 18
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 35,
+"nfa": 23
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 33,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 64,
+"nfa": 43
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 20,
+"nfa": 13
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 20,
+"nfa": 13
+},
+{
+"text": "colour",
+"match": null,
+"steps": 21,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "a{2,}b",
+"program": 7,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 4,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 10,
+"nfa": 4
+},
+{
+"text": "abc",
+"match": null,
+"steps": 18,
+"nfa": 9
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 85,
+"nfa": 58
+},
+{
+"text": "xaab",
+"match": [
+1,
+4
+],
+"steps": 13,
+"nfa": 20
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 46,
+"nfa": 23
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 44,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 84,
+"nfa": 43
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 26,
+"nfa": 13
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 26,
+"nfa": 13
+},
+{
+"text": "colour",
+"match": null,
+"steps": 28,
+"nfa": 13
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "a",
+"suffix": "",
+"steps": [
+19,
+46,
+109,
+235,
+514,
+1135,
+2584,
+5860,
+13114
+]
+}
+},
+{
+"pattern": ".",
+"program": 2,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 1,
+"nfa": 1
+},
+{
+"text": "a",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 4
+},
+{
+"text": "abc",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "xaab",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "cat hotdog",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "2026-01-31",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "mail me@example.com",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "a b  ",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "accbd",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "colour",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+}
+],
+"attack": null
+},
+{
+"pattern": "[a-z]+",
+"program": 5,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 3,
+"nfa": 1
+},
+{
+"text": "a",
+"match": [
+0,
+1
+],
+"steps": 5,
+"nfa": 6
+},
+{
+"text": "abc",
+"match": [
+0,
+3
+],
+"steps": 9,
+"nfa": 14
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+6
+],
+"steps": 15,
+"nfa": 14
+},
+{
+"text": "xaab",
+"match": [
+0,
+4
+],
+"steps": 11,
+"nfa": 14
+},
+{
+"text": "cat hotdog",
+"match": [
+0,
+3
+],
+"steps": 9,
+"nfa": 14
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 33,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": [
+0,
+4
+],
+"steps": 11,
+"nfa": 14
+},
+{
+"text": "a b  ",
+"match": [
+0,
+1
+],
+"steps": 5,
+"nfa": 10
+},
+{
+"text": "accbd",
+"match": [
+0,
+5
+],
+"steps": 13,
+"nfa": 14
+},
+{
+"text": "colour",
+"match": [
+0,
+6
+],
+"steps": 15,
+"nfa": 14
+}
+],
+"attack": null
+},
+{
+"pattern": "[^a-z]",
+"program": 2,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 1,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 2,
+"nfa": 3
+},
+{
+"text": "abc",
+"match": null,
+"steps": 4,
+"nfa": 7
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 7,
+"nfa": 13
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 5,
+"nfa": 9
+},
+{
+"text": "cat hotdog",
+"match": [
+3,
+4
+],
+"steps": 4,
+"nfa": 12
+},
+{
+"text": "2026-01-31",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "mail me@example.com",
+"match": [
+4,
+5
+],
+"steps": 5,
+"nfa": 14
+},
+{
+"text": "a b  ",
+"match": [
+1,
+2
+],
+"steps": 2,
+"nfa": 8
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 6,
+"nfa": 11
+},
+{
+"text": "colour",
+"match": null,
+"steps": 7,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "^abc",
+"program": 5,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 3,
+"nfa": 2
+},
+{
+"text": "a",
+"match": null,
+"steps": 6,
+"nfa": 6
+},
+{
+"text": "abc",
+"match": [
+0,
+3
+],
+"steps": 5,
+"nfa": 14
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 16,
+"nfa": 17
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 11,
+"nfa": 11
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 23,
+"nfa": 23
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 23,
+"nfa": 23
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 41,
+"nfa": 41
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 14,
+"nfa": 15
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 14,
+"nfa": 15
+},
+{
+"text": "colour",
+"match": null,
+"steps": 15,
+"nfa": 15
+}
+],
+"attack": null
+},
+{
+"pattern": "abc$",
+"program": 5,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 2,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 5,
+"nfa": 4
+},
+{
+"text": "abc",
+"match": [
+0,
+3
+],
+"steps": 5,
+"nfa": 13
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 20,
+"nfa": 24
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 13,
+"nfa": 14
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 23,
+"nfa": 23
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 22,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 42,
+"nfa": 43
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 13,
+"nfa": 13
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 13,
+"nfa": 13
+},
+{
+"text": "colour",
+"match": null,
+"steps": 14,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "^$",
+"program": 3,
+"runs": [
+{
+"text": "",
+"match": [
+0,
+0
+],
+"steps": 3,
+"nfa": 3
+},
+{
+"text": "a",
+"match": null,
+"steps": 5,
+"nfa": 5
+},
+{
+"text": "abc",
+"match": null,
+"steps": 9,
+"nfa": 9
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 15,
+"nfa": 15
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 11,
+"nfa": 11
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 23,
+"nfa": 23
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 23,
+"nfa": 23
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 41,
+"nfa": 41
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 13,
+"nfa": 13
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 13,
+"nfa": 13
+},
+{
+"text": "colour",
+"match": null,
+"steps": 15,
+"nfa": 15
+}
+],
+"attack": null
+},
+{
+"pattern": "(a)(b)",
+"program": 7,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 3,
+"nfa": 2
+},
+{
+"text": "a",
+"match": null,
+"steps": 8,
+"nfa": 9
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 5,
+"nfa": 22
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 33,
+"nfa": 59
+},
+{
+"text": "xaab",
+"match": [
+2,
+4
+],
+"steps": 13,
+"nfa": 32
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 35,
+"nfa": 48
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 33,
+"nfa": 42
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 64,
+"nfa": 90
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 20,
+"nfa": 28
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 20,
+"nfa": 28
+},
+{
+"text": "colour",
+"match": null,
+"steps": 21,
+"nfa": 26
+}
+],
+"attack": null
+},
+{
+"pattern": "(a|b)*c",
+"program": 10,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 8,
+"nfa": 6
+},
+{
+"text": "a",
+"match": null,
+"steps": 22,
+"nfa": 21
+},
+{
+"text": "abc",
+"match": [
+0,
+3
+],
+"steps": 17,
+"nfa": 53
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 182,
+"nfa": 111
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 76,
+"nfa": 68
+},
+{
+"text": "cat hotdog",
+"match": [
+0,
+1
+],
+"steps": 8,
+"nfa": 35
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 88,
+"nfa": 126
+},
+{
+"text": "mail me@example.com",
+"match": [
+16,
+17
+],
+"steps": 148,
+"nfa": 230
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 60,
+"nfa": 76
+},
+{
+"text": "accbd",
+"match": [
+0,
+2
+],
+"steps": 12,
+"nfa": 45
+},
+{
+"text": "colour",
+"match": [
+0,
+1
+],
+"steps": 8,
+"nfa": 26
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "a",
+"suffix": "",
+"steps": [
+42,
+100,
+232,
+492,
+1062,
+2322,
+5248,
+11842
+]
+}
+},
+{
+"pattern": "(?:ab)+",
+"program": 7,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 5,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 11,
+"nfa": 4
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 10,
+"nfa": 14
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 41,
+"nfa": 24
+},
+{
+"text": "xaab",
+"match": [
+2,
+4
+],
+"steps": 21,
+"nfa": 16
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 56,
+"nfa": 23
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 55,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 102,
+"nfa": 43
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 31,
+"nfa": 13
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 31,
+"nfa": 13
+},
+{
+"text": "colour",
+"match": null,
+"steps": 35,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "\\d+",
+"program": 5,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 3,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 6,
+"nfa": 3
+},
+{
+"text": "abc",
+"match": null,
+"steps": 12,
+"nfa": 7
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 21,
+"nfa": 13
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 15,
+"nfa": 9
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 33,
+"nfa": 21
+},
+{
+"text": "2026-01-31",
+"match": [
+0,
+4
+],
+"steps": 11,
+"nfa": 14
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 60,
+"nfa": 39
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 18,
+"nfa": 11
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 18,
+"nfa": 11
+},
+{
+"text": "colour",
+"match": null,
+"steps": 21,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "\\w+@\\w+",
+"program": 10,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 4,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 11,
+"nfa": 6
+},
+{
+"text": "abc",
+"match": null,
+"steps": 34,
+"nfa": 25
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 91,
+"nfa": 55
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 50,
+"nfa": 35
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 125,
+"nfa": 85
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 92,
+"nfa": 75
+},
+{
+"text": "mail me@example.com",
+"match": [
+5,
+15
+],
+"steps": 76,
+"nfa": 86
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 30,
+"nfa": 23
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 69,
+"nfa": 45
+},
+{
+"text": "colour",
+"match": null,
+"steps": 91,
+"nfa": 55
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "0",
+"suffix": "",
+"steps": [
+21,
+50,
+116,
+246,
+531,
+1161,
+2624,
+5921,
+13206
+]
+}
+},
+{
+"pattern": "\\D\\S",
+"program": 3,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 2,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 5,
+"nfa": 4
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 3,
+"nfa": 14
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+2
+],
+"steps": 3,
+"nfa": 14
+},
+{
+"text": "xaab",
+"match": [
+0,
+2
+],
+"steps": 3,
+"nfa": 14
+},
+{
+"text": "cat hotdog",
+"match": [
+0,
+2
+],
+"steps": 3,
+"nfa": 14
+},
+{
+"text": "2026-01-31",
+"match": [
+4,
+6
+],
+"steps": 11,
+"nfa": 18
+},
+{
+"text": "mail me@example.com",
+"match": [
+0,
+2
+],
+"steps": 3,
+"nfa": 14
+},
+{
+"text": "a b  ",
+"match": [
+1,
+3
+],
+"steps": 6,
+"nfa": 17
+},
+{
+"text": "accbd",
+"match": [
+0,
+2
+],
+"steps": 3,
+"nfa": 14
+},
+{
+"text": "colour",
+"match": [
+0,
+2
+],
+"steps": 3,
+"nfa": 14
+}
+],
+"attack": null
+},
+{
+"pattern": "a+?b",
+"program": 6,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 4,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 11,
+"nfa": 6
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 6,
+"nfa": 14
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 91,
+"nfa": 55
+},
+{
+"text": "xaab",
+"match": [
+1,
+4
+],
+"steps": 13,
+"nfa": 24
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 47,
+"nfa": 27
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 44,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 86,
+"nfa": 51
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 27,
+"nfa": 17
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 27,
+"nfa": 17
+},
+{
+"text": "colour",
+"match": null,
+"steps": 28,
+"nfa": 13
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "a",
+"suffix": "",
+"steps": [
+21,
+50,
+116,
+246,
+531,
+1161,
+2624,
+5921,
+13206
+]
+}
+},
+{
+"pattern": "(a*?)b",
+"program": 7,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 6,
+"nfa": 5
+},
+{
+"text": "a",
+"match": null,
+"steps": 15,
+"nfa": 16
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 8,
+"nfa": 34
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 105,
+"nfa": 76
+},
+{
+"text": "xaab",
+"match": [
+1,
+4
+],
+"steps": 17,
+"nfa": 50
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 69,
+"nfa": 107
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 66,
+"nfa": 105
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 126,
+"nfa": 199
+},
+{
+"text": "a b  ",
+"match": [
+2,
+3
+],
+"steps": 20,
+"nfa": 44
+},
+{
+"text": "accbd",
+"match": [
+3,
+4
+],
+"steps": 26,
+"nfa": 54
+},
+{
+"text": "colour",
+"match": null,
+"steps": 42,
+"nfa": 65
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "a",
+"suffix": "",
+"steps": [
+27,
+60,
+132,
+270,
+567,
+1215,
+2706,
+6045,
+13392
+]
+}
+},
+{
+"pattern": "a(b|c)*d",
+"program": 11,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 2,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 11,
+"nfa": 9
+},
+{
+"text": "abc",
+"match": null,
+"steps": 27,
+"nfa": 45
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 56,
+"nfa": 79
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 30,
+"nfa": 42
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 29,
+"nfa": 33
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 22,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 54,
+"nfa": 63
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 19,
+"nfa": 23
+},
+{
+"text": "accbd",
+"match": [
+0,
+5
+],
+"steps": 23,
+"nfa": 74
+},
+{
+"text": "colour",
+"match": null,
+"steps": 14,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "(|a)b",
+"program": 7,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 6,
+"nfa": 6
+},
+{
+"text": "a",
+"match": null,
+"steps": 13,
+"nfa": 18
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 7,
+"nfa": 38
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 48,
+"nfa": 78
+},
+{
+"text": "xaab",
+"match": [
+2,
+4
+],
+"steps": 20,
+"nfa": 55
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 67,
+"nfa": 126
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 66,
+"nfa": 126
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 122,
+"nfa": 234
+},
+{
+"text": "a b  ",
+"match": [
+2,
+3
+],
+"steps": 18,
+"nfa": 50
+},
+{
+"text": "accbd",
+"match": [
+3,
+4
+],
+"steps": 24,
+"nfa": 62
+},
+{
+"text": "colour",
+"match": null,
+"steps": 42,
+"nfa": 78
+}
+],
+"attack": null
+},
+{
+"pattern": "x{0}y",
+"program": 2,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 4,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 8,
+"nfa": 3
+},
+{
+"text": "abc",
+"match": null,
+"steps": 16,
+"nfa": 7
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 28,
+"nfa": 13
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 20,
+"nfa": 9
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 44,
+"nfa": 21
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 44,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 80,
+"nfa": 39
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 24,
+"nfa": 11
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 24,
+"nfa": 11
+},
+{
+"text": "colour",
+"match": null,
+"steps": 28,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "^\\d{4}-\\d\\d-\\d\\d$",
+"program": 13,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 5,
+"nfa": 2
+},
+{
+"text": "a",
+"match": null,
+"steps": 7,
+"nfa": 5
+},
+{
+"text": "abc",
+"match": null,
+"steps": 11,
+"nfa": 9
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 17,
+"nfa": 15
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 13,
+"nfa": 11
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 25,
+"nfa": 23
+},
+{
+"text": "2026-01-31",
+"match": [
+0,
+10
+],
+"steps": 19,
+"nfa": 43
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 43,
+"nfa": 41
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 15,
+"nfa": 13
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 15,
+"nfa": 13
+},
+{
+"text": "colour",
+"match": null,
+"steps": 17,
+"nfa": 15
+}
+],
+"attack": null
+},
+{
+"pattern": "colou?r",
+"program": 8,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 2,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 4,
+"nfa": 3
+},
+{
+"text": "abc",
+"match": null,
+"steps": 9,
+"nfa": 8
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 14,
+"nfa": 13
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 10,
+"nfa": 9
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 23,
+"nfa": 23
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 22,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 42,
+"nfa": 43
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 12,
+"nfa": 11
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 14,
+"nfa": 15
+},
+{
+"text": "colour",
+"match": [
+0,
+6
+],
+"steps": 10,
+"nfa": 28
+}
+],
+"attack": null
+},
+{
+"pattern": "^\\w+@\\w+\\.\\w+$",
+"program": 17,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 5,
+"nfa": 2
+},
+{
+"text": "a",
+"match": null,
+"steps": 10,
+"nfa": 8
+},
+{
+"text": "abc",
+"match": null,
+"steps": 20,
+"nfa": 27
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 35,
+"nfa": 57
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 25,
+"nfa": 37
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 34,
+"nfa": 45
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 37,
+"nfa": 53
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 55,
+"nfa": 71
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 18,
+"nfa": 19
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 30,
+"nfa": 47
+},
+{
+"text": "colour",
+"match": null,
+"steps": 35,
+"nfa": 57
+}
+],
+"attack": null
+},
+{
+"pattern": "(a+)+b",
+"program": 16,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 7,
+"nfa": 2
+},
+{
+"text": "a",
+"match": null,
+"steps": 22,
+"nfa": 13
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 15,
+"nfa": 28
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 1009,
+"nfa": 155
+},
+{
+"text": "xaab",
+"match": [
+1,
+4
+],
+"steps": 24,
+"nfa": 57
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 85,
+"nfa": 56
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 77,
+"nfa": 42
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 156,
+"nfa": 106
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 50,
+"nfa": 36
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 50,
+"nfa": 36
+},
+{
+"text": "colour",
+"match": null,
+"steps": 49,
+"nfa": 26
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "a",
+"pump": "a",
+"suffix": "",
+"steps": [
+116,
+243,
+498,
+1009,
+2032,
+4079,
+8174,
+16365
+]
+}
+},
+{
+"pattern": "(a|a)*b",
+"program": 10,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 8,
+"nfa": 6
+},
+{
+"text": "a",
+"match": null,
+"steps": 28,
+"nfa": 21
+},
+{
+"text": "abc",
+"match": [
+0,
+2
+],
+"steps": 12,
+"nfa": 44
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 1496,
+"nfa": 111
+},
+{
+"text": "xaab",
+"match": [
+1,
+4
+],
+"steps": 24,
+"nfa": 67
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 100,
+"nfa": 132
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 88,
+"nfa": 126
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 184,
+"nfa": 246
+},
+{
+"text": "a b  ",
+"match": [
+2,
+3
+],
+"steps": 36,
+"nfa": 56
+},
+{
+"text": "accbd",
+"match": [
+3,
+4
+],
+"steps": 44,
+"nfa": 68
+},
+{
+"text": "colour",
+"match": null,
+"steps": 56,
+"nfa": 78
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "",
+"pump": "a",
+"suffix": "",
+"steps": [
+72,
+164,
+352,
+732,
+1496,
+3028,
+6096,
+12236
+]
+}
+},
+{
+"pattern": "(a|aa)+$",
+"program": 18,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 8,
+"nfa": 4
+},
+{
+"text": "a",
+"match": [
+0,
+1
+],
+"steps": 13,
+"nfa": 22
+},
+{
+"text": "abc",
+"match": null,
+"steps": 40,
+"nfa": 46
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+6
+],
+"steps": 33,
+"nfa": 188
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 71,
+"nfa": 80
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 96,
+"nfa": 102
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 88,
+"nfa": 84
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 176,
+"nfa": 192
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 56,
+"nfa": 62
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 56,
+"nfa": 62
+},
+{
+"text": "colour",
+"match": null,
+"steps": 56,
+"nfa": 52
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "a",
+"pump": "a",
+"suffix": "0",
+"steps": [
+117,
+209,
+362,
+614,
+1026,
+1697,
+2787,
+4555,
+7420,
+12060,
+19572
+]
+}
+},
+{
+"pattern": "^(\\s*\\w+)+$",
+"program": 23,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 12,
+"nfa": 5
+},
+{
+"text": "a",
+"match": [
+0,
+1
+],
+"steps": 24,
+"nfa": 21
+},
+{
+"text": "abc",
+"match": [
+0,
+3
+],
+"steps": 28,
+"nfa": 77
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+6
+],
+"steps": 34,
+"nfa": 173
+},
+{
+"text": "xaab",
+"match": [
+0,
+4
+],
+"steps": 30,
+"nfa": 109
+},
+{
+"text": "cat hotdog",
+"match": [
+0,
+10
+],
+"steps": 51,
+"nfa": 233
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 212,
+"nfa": 135
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 558,
+"nfa": 203
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 61,
+"nfa": 77
+},
+{
+"text": "accbd",
+"match": [
+0,
+5
+],
+"steps": 32,
+"nfa": 141
+},
+{
+"text": "colour",
+"match": [
+0,
+6
+],
+"steps": 34,
+"nfa": 173
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "0",
+"pump": "0",
+"suffix": " ",
+"steps": [
+124,
+242,
+476,
+942,
+1872,
+3730,
+7444,
+14870
+]
+}
+},
+{
+"pattern": "\\s+$",
+"program": 6,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 4,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 8,
+"nfa": 3
+},
+{
+"text": "abc",
+"match": null,
+"steps": 16,
+"nfa": 7
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 28,
+"nfa": 13
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 20,
+"nfa": 9
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 47,
+"nfa": 27
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 44,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 83,
+"nfa": 45
+},
+{
+"text": "a b  ",
+"match": [
+3,
+5
+],
+"steps": 24,
+"nfa": 28
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 24,
+"nfa": 11
+},
+{
+"text": "colour",
+"match": null,
+"steps": 28,
+"nfa": 13
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": " ",
+"suffix": "0",
+"steps": [
+25,
+54,
+120,
+250,
+535,
+1165,
+2628,
+5925,
+13210
+]
+}
+},
+{
+"pattern": "a+a+b",
+"program": 10,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 4,
+"nfa": 1
+},
+{
+"text": "a",
+"match": null,
+"steps": 13,
+"nfa": 6
+},
+{
+"text": "abc",
+"match": null,
+"steps": 21,
+"nfa": 13
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 238,
+"nfa": 89
+},
+{
+"text": "xaab",
+"match": [
+1,
+4
+],
+"steps": 21,
+"nfa": 30
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 49,
+"nfa": 27
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 44,
+"nfa": 21
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 90,
+"nfa": 51
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 29,
+"nfa": 17
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 29,
+"nfa": 17
+},
+{
+"text": "colour",
+"match": null,
+"steps": 28,
+"nfa": 13
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "a",
+"pump": "a",
+"suffix": "",
+"steps": [
+58,
+159,
+468,
+1300,
+3838,
+11830
+]
+}
+},
+{
+"pattern": "(x+x+)+y",
+"program": 24,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 8,
+"nfa": 2
+},
+{
+"text": "a",
+"match": null,
+"steps": 16,
+"nfa": 6
+},
+{
+"text": "abc",
+"match": null,
+"steps": 32,
+"nfa": 14
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 56,
+"nfa": 26
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 45,
+"nfa": 24
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 88,
+"nfa": 42
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 88,
+"nfa": 42
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 165,
+"nfa": 84
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 48,
+"nfa": 22
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 48,
+"nfa": 22
+},
+{
+"text": "colour",
+"match": null,
+"steps": 56,
+"nfa": 26
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "xx",
+"pump": "x",
+"suffix": "",
+"steps": [
+214,
+437,
+884,
+1779,
+3570,
+7153,
+14320
+]
+}
+},
+{
+"pattern": "^(([a-z])+.)+[A-Z]([a-z])+$",
+"program": 36,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 10,
+"nfa": 4
+},
+{
+"text": "a",
+"match": null,
+"steps": 16,
+"nfa": 14
+},
+{
+"text": "abc",
+"match": null,
+"steps": 48,
+"nfa": 64
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 198,
+"nfa": 192
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 78,
+"nfa": 104
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 430,
+"nfa": 245
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 30,
+"nfa": 27
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 2640,
+"nfa": 461
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 44,
+"nfa": 63
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 124,
+"nfa": 148
+},
+{
+"text": "colour",
+"match": null,
+"steps": 198,
+"nfa": 192
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "a0a",
+"pump": "a",
+"suffix": "",
+"steps": [
+64,
+94,
+140,
+214,
+332,
+522,
+828,
+1322,
+2120,
+3410,
+5496,
+8870,
+14328
+]
+}
+},
+{
+"pattern": "^(\\w+\\.)*\\w+@\\w+$",
+"program": 21,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 12,
+"nfa": 5
+},
+{
+"text": "a",
+"match": null,
+"steps": 20,
+"nfa": 17
+},
+{
+"text": "abc",
+"match": null,
+"steps": 36,
+"nfa": 51
+},
+{
+"text": "aaaaaa",
+"match": null,
+"steps": 60,
+"nfa": 105
+},
+{
+"text": "xaab",
+"match": null,
+"steps": 44,
+"nfa": 69
+},
+{
+"text": "cat hotdog",
+"match": null,
+"steps": 50,
+"nfa": 73
+},
+{
+"text": "2026-01-31",
+"match": null,
+"steps": 56,
+"nfa": 89
+},
+{
+"text": "mail me@example.com",
+"match": null,
+"steps": 74,
+"nfa": 107
+},
+{
+"text": "a b  ",
+"match": null,
+"steps": 28,
+"nfa": 31
+},
+{
+"text": "accbd",
+"match": null,
+"steps": 52,
+"nfa": 87
+},
+{
+"text": "colour",
+"match": null,
+"steps": 60,
+"nfa": 105
+}
+],
+"attack": null
+},
+{
+"pattern": "^\\w*?(.|c)+(c|b)b{1,2}",
+"program": 28,
+"runs": [
+{
+"text": "bcb",
+"match": [
+0,
+3
+],
+"steps": 64,
+"nfa": 129
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "0",
+"pump": "0c",
+"suffix": "",
+"steps": [
+376,
+924,
+2072,
+4420,
+9168,
+18716
+]
+}
+},
+{
+"pattern": "\\w?c*?(b)a*$",
+"program": 13,
+"runs": [
+{
+"text": "b2 122b1b",
+"match": [
+7,
+9
+],
+"steps": 124,
+"nfa": 135
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "c",
+"suffix": "",
+"steps": [
+55,
+133,
+310,
+658,
+1420,
+3103,
+7009,
+15808
+]
+}
+},
+{
+"pattern": "^.+a+",
+"program": 10,
+"runs": [
+{
+"text": "1bc ",
+"match": null,
+"steps": 33,
+"nfa": 37
+}
+],
+"attack": null
+},
+{
+"pattern": "b*.b(\\d|b)+",
+"program": 20,
+"runs": [
+{
+"text": "21c11c 2",
+"match": null,
+"steps": 53,
+"nfa": 66
+}
+],
+"attack": null
+},
+{
+"pattern": "(.)+$",
+"program": 10,
+"runs": [
+{
+"text": "1",
+"match": [
+0,
+1
+],
+"steps": 9,
+"nfa": 12
+}
+],
+"attack": null
+},
+{
+"pattern": "(\\d|c)([ab]|b)*a*?(b|c)",
+"program": 24,
+"runs": [
+{
+"text": "1ab",
+"match": [
+0,
+3
+],
+"steps": 43,
+"nfa": 101
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "0",
+"pump": "a",
+"suffix": "",
+"steps": [
+75,
+151,
+310,
+606,
+1230,
+2571,
+5623,
+12406
+]
+}
+},
+{
+"pattern": "(\\w|c)\\w{1,2}c+(b)$",
+"program": 18,
+"runs": [
+{
+"text": "12",
+"match": null,
+"steps": 26,
+"nfa": 32
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "c",
+"suffix": "",
+"steps": [
+37,
+127,
+382,
+946,
+2272,
+5341,
+12691
+]
+}
+},
+{
+"pattern": "(a|b)*?(b)(\\w|c)*",
+"program": 20,
+"runs": [
+{
+"text": "ca ba1c1",
+"match": [
+3,
+8
+],
+"steps": 61,
+"nfa": 113
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "a",
+"suffix": "",
+"steps": [
+48,
+115,
+268,
+570,
+1233,
+2700,
+6109,
+13795
+]
+}
+},
+{
+"pattern": "(b|c){1,2}",
+"program": 14,
+"runs": [
+{
+"text": " 12",
+"match": null,
+"steps": 24,
+"nfa": 28
+}
+],
+"attack": null
+},
+{
+"pattern": "[^a]\\w(\\d)*$",
+"program": 9,
+"runs": [
+{
+"text": "1b",
+"match": [
+0,
+2
+],
+"steps": 8,
+"nfa": 13
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "0",
+"suffix": " ",
+"steps": [
+16,
+44,
+116,
+268,
+616,
+1408,
+3284,
+7568,
+17116
+]
+}
+},
+{
+"pattern": "(.|c)?.+$",
+"program": 13,
+"runs": [
+{
+"text": "bc2b ",
+"match": [
+0,
+5
+],
+"steps": 19,
+"nfa": 119
+}
+],
+"attack": null
+},
+{
+"pattern": "^(\\d)",
+"program": 5,
+"runs": [
+{
+"text": "c22ab2bab",
+"match": null,
+"steps": 22,
+"nfa": 23
+}
+],
+"attack": null
+},
+{
+"pattern": "(\\d|c)+[ab]{1,2}",
+"program": 18,
+"runs": [
+{
+"text": "ba",
+"match": null,
+"steps": 21,
+"nfa": 20
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "0",
+"suffix": "",
+"steps": [
+45,
+115,
+280,
+612,
+1350,
+2997,
+6847,
+15562
+]
+}
+},
+{
+"pattern": "\\w*?(b){1,2}",
+"program": 11,
+"runs": [
+{
+"text": "c2 2a",
+"match": null,
+"steps": 84,
+"nfa": 51
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "0",
+"suffix": "",
+"steps": [
+42,
+100,
+232,
+492,
+1062,
+2322,
+5248,
+11842
+]
+}
+},
+{
+"pattern": "\\d(a|b)?(c)+$",
+"program": 18,
+"runs": [
+{
+"text": " 1a 222",
+"match": null,
+"steps": 61,
+"nfa": 72
+}
+],
+"attack": null
+},
+{
+"pattern": "a+[^a]$",
+"program": 7,
+"runs": [
+{
+"text": "ab1b",
+"match": null,
+"steps": 24,
+"nfa": 17
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "a",
+"suffix": "",
+"steps": [
+21,
+50,
+116,
+246,
+531,
+1161,
+2624,
+5921,
+13206
+]
+}
+},
+{
+"pattern": "(\\w|b)*",
+"program": 9,
+"runs": [
+{
+"text": "1",
+"match": [
+0,
+1
+],
+"steps": 10,
+"nfa": 21
+}
+],
+"attack": null
+},
+{
+"pattern": "\\w{1,2}$",
+"program": 5,
+"runs": [
+{
+"text": "a21",
+"match": [
+1,
+3
+],
+"steps": 17,
+"nfa": 23
+}
+],
+"attack": null
+},
+{
+"pattern": "([^a]|c)+b+",
+"program": 19,
+"runs": [
+{
+"text": "1bccc1a2",
+"match": [
+0,
+2
+],
+"steps": 200,
+"nfa": 79
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "0",
+"pump": "0c",
+"suffix": "",
+"steps": [
+298,
+736,
+1654,
+3532,
+7330,
+14968
+]
+}
+},
+{
+"pattern": "(\\d)?",
+"program": 5,
+"runs": [
+{
+"text": "1  a",
+"match": [
+0,
+1
+],
+"steps": 5,
+"nfa": 10
+}
+],
+"attack": null
+},
+{
+"pattern": "^b+",
+"program": 6,
+"runs": [
+{
+"text": "a ba ",
+"match": null,
+"steps": 15,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "\\w*?b?(a)+(a|c)$",
+"program": 21,
+"runs": [
+{
+"text": " 1 a 1",
+"match": null,
+"steps": 111,
+"nfa": 99
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "a",
+"suffix": "0",
+"steps": [
+127,
+351,
+1067,
+3067,
+9347
+]
+}
+},
+{
+"pattern": "[ab]*([ab]|c)c*\\w",
+"program": 14,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 8,
+"nfa": 6
+}
+],
+"attack": null
+},
+{
+"pattern": ".*?.+.*",
+"program": 11,
+"runs": [
+{
+"text": "  1bc2",
+"match": [
+0,
+6
+],
+"steps": 21,
+"nfa": 35
+}
+],
+"attack": null
+},
+{
+"pattern": "(\\w){1,2}b*",
+"program": 11,
+"runs": [
+{
+"text": "1",
+"match": [
+0,
+1
+],
+"steps": 11,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "^(\\w)*?(\\d|c)+[^a]*?(\\w)*",
+"program": 29,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 12,
+"nfa": 8
+}
+],
+"attack": null
+},
+{
+"pattern": "([^a]|c)ca*",
+"program": 11,
+"runs": [
+{
+"text": "2bc",
+"match": [
+1,
+3
+],
+"steps": 14,
+"nfa": 46
+}
+],
+"attack": null
+},
+{
+"pattern": "^b{1,2}$",
+"program": 6,
+"runs": [
+{
+"text": "2 cc12",
+"match": null,
+"steps": 17,
+"nfa": 15
+}
+],
+"attack": null
+},
+{
+"pattern": "b(\\w|c)\\w",
+"program": 9,
+"runs": [
+{
+"text": "c",
+"match": null,
+"steps": 4,
+"nfa": 3
+}
+],
+"attack": null
+},
+{
+"pattern": "[^a]?(c|c)b{1,2}",
+"program": 12,
+"runs": [
+{
+"text": "b1 ",
+"match": null,
+"steps": 47,
+"nfa": 42
+}
+],
+"attack": null
+},
+{
+"pattern": "(\\w)+[^a]{1,2}(.|c){1,2}(b|b)$",
+"program": 32,
+"runs": [
+{
+"text": "c",
+"match": null,
+"steps": 16,
+"nfa": 11
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "0",
+"suffix": "",
+"steps": [
+41,
+195,
+786,
+2260,
+5941,
+14770
+]
+}
+},
+{
+"pattern": "[ab]*?(a)(\\w|b)*?",
+"program": 15,
+"runs": [
+{
+"text": "c21 ",
+"match": null,
+"steps": 30,
+"nfa": 36
+}
+],
+"attack": null
+},
+{
+"pattern": ".",
+"program": 2,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 1,
+"nfa": 1
+},
+{
+"text": "a",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 4
+},
+{
+"text": "abc",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "aaaaaa",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "xaab",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "cat hotdog",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "2026-01-31",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "mail me@example.com",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "a b  ",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "accbd",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+},
+{
+"text": "colour",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+}
+],
+"attack": null
+},
+{
+"pattern": "^[^a](\\w|c){1,2}$",
+"program": 17,
+"runs": [
+{
+"text": "11aab",
+"match": null,
+"steps": 27,
+"nfa": 43
+}
+],
+"attack": null
+},
+{
+"pattern": "^\\w{1,2}b+[ab]?c*?",
+"program": 14,
+"runs": [
+{
+"text": "ab   bbb1",
+"match": [
+0,
+2
+],
+"steps": 21,
+"nfa": 30
+}
+],
+"attack": null
+},
+{
+"pattern": "\\d*?(.)?[ab]$",
+"program": 10,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 9,
+"nfa": 6
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "0",
+"suffix": "",
+"steps": [
+54,
+135,
+324,
+702,
+1539,
+3402,
+7749,
+17577
+]
+}
+},
+{
+"pattern": "^a",
+"program": 3,
+"runs": [
+{
+"text": "2 aabab",
+"match": null,
+"steps": 17,
+"nfa": 17
+}
+],
+"attack": null
+},
+{
+"pattern": "b{1,2}(c|c)+\\d*?(\\d|b)+",
+"program": 35,
+"runs": [
+{
+"text": "1",
+"match": null,
+"steps": 8,
+"nfa": 3
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "bc",
+"pump": "c",
+"suffix": "",
+"steps": [
+224,
+452,
+904,
+1804,
+3600,
+7188,
+14360
+]
+}
+},
+{
+"pattern": "\\w.([ab])(.){1,2}",
+"program": 13,
+"runs": [
+{
+"text": "ac12b ",
+"match": [
+2,
+6
+],
+"steps": 22,
+"nfa": 52
+}
+],
+"attack": null
+},
+{
+"pattern": "^.\\w[ab]{1,2}",
+"program": 7,
+"runs": [
+{
+"text": "b 1",
+"match": null,
+"steps": 10,
+"nfa": 11
+}
+],
+"attack": null
+},
+{
+"pattern": "^\\d*?$",
+"program": 6,
+"runs": [
+{
+"text": "c12a 12",
+"match": null,
+"steps": 20,
+"nfa": 21
+}
+],
+"attack": null
+},
+{
+"pattern": "^.?.*?$",
+"program": 8,
+"runs": [
+{
+"text": "b 22a",
+"match": [
+0,
+5
+],
+"steps": 21,
+"nfa": 58
+}
+],
+"attack": null
+},
+{
+"pattern": "^.{1,2}[^a]*",
+"program": 8,
+"runs": [
+{
+"text": "cbcc",
+"match": [
+0,
+4
+],
+"steps": 15,
+"nfa": 20
+}
+],
+"attack": null
+},
+{
+"pattern": "^.(b)",
+"program": 6,
+"runs": [
+{
+"text": "a21b2cc",
+"match": null,
+"steps": 19,
+"nfa": 21
+}
+],
+"attack": null
+},
+{
+"pattern": "(\\d|b)?(c|c){1,2}(a|c){1,2}",
+"program": 34,
+"runs": [
+{
+"text": "2",
+"match": null,
+"steps": 33,
+"nfa": 29
+}
+],
+"attack": null
+},
+{
+"pattern": "[^a]{1,2}",
+"program": 4,
+"runs": [
+{
+"text": "c2",
+"match": [
+0,
+2
+],
+"steps": 6,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "^(b|c)?(\\w)(.)*b",
+"program": 18,
+"runs": [
+{
+"text": "2bc2",
+"match": [
+0,
+2
+],
+"steps": 27,
+"nfa": 50
+}
+],
+"attack": null
+},
+{
+"pattern": "^(b|b)+",
+"program": 16,
+"runs": [
+{
+"text": "2b2 b2  ",
+"match": null,
+"steps": 24,
+"nfa": 25
+}
+],
+"attack": null
+},
+{
+"pattern": "^.a\\d{1,2}[^a]",
+"program": 8,
+"runs": [
+{
+"text": "2a ",
+"match": null,
+"steps": 13,
+"nfa": 13
+}
+],
+"attack": null
+},
+{
+"pattern": "^(a)*?$",
+"program": 8,
+"runs": [
+{
+"text": "abb",
+"match": null,
+"steps": 17,
+"nfa": 27
+}
+],
+"attack": null
+},
+{
+"pattern": "^.*([ab]){1,2}c+c?",
+"program": 18,
+"runs": [
+{
+"text": "21 ccac",
+"match": [
+0,
+7
+],
+"steps": 42,
+"nfa": 103
+}
+],
+"attack": null
+},
+{
+"pattern": "c{1,2}(c|b)*(\\w|b){1,2}(a|c)*",
+"program": 33,
+"runs": [
+{
+"text": "1a1 ",
+"match": null,
+"steps": 20,
+"nfa": 9
+}
+],
+"attack": null
+},
+{
+"pattern": "c+\\w{1,2}b?(a){1,2}",
+"program": 17,
+"runs": [
+{
+"text": "b2",
+"match": null,
+"steps": 12,
+"nfa": 5
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "c",
+"suffix": "",
+"steps": [
+36,
+148,
+481,
+1233,
+3021,
+7188,
+17212
+]
+}
+},
+{
+"pattern": "\\d*?.(b|b)*\\d?$",
+"program": 16,
+"runs": [
+{
+"text": "22a2cb c",
+"match": [
+7,
+8
+],
+"steps": 215,
+"nfa": 184
+}
+],
+"attack": null
+},
+{
+"pattern": "b{1,2}(a)+\\w*?\\w?",
+"program": 17,
+"runs": [
+{
+"text": "baac cb2c",
+"match": [
+0,
+4
+],
+"steps": 22,
+"nfa": 43
+}
+],
+"attack": null
+},
+{
+"pattern": "(\\d|b)?([ab]|b)+[ab]*([ab])?$",
+"program": 30,
+"runs": [
+{
+"text": "b2",
+"match": null,
+"steps": 79,
+"nfa": 75
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "a",
+"pump": "ab",
+"suffix": "0",
+"steps": [
+837,
+2486,
+6403,
+15036
+]
+}
+},
+{
+"pattern": "\\d+a{1,2}",
+"program": 8,
+"runs": [
+{
+"text": "a1a1b bc",
+"match": [
+1,
+3
+],
+"steps": 15,
+"nfa": 23
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "0",
+"suffix": "",
+"steps": [
+27,
+70,
+172,
+378,
+837,
+1863,
+4264,
+9703
+]
+}
+},
+{
+"pattern": "^b\\d*(.)*?",
+"program": 11,
+"runs": [
+{
+"text": "22 abb",
+"match": null,
+"steps": 15,
+"nfa": 15
+}
+],
+"attack": null
+},
+{
+"pattern": ".a+",
+"program": 6,
+"runs": [
+{
+"text": "1ab21a",
+"match": [
+0,
+2
+],
+"steps": 7,
+"nfa": 17
+}
+],
+"attack": null
+},
+{
+"pattern": "[^a]",
+"program": 2,
+"runs": [
+{
+"text": "1bc2bcb2c",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+}
+],
+"attack": null
+},
+{
+"pattern": "\\d*(\\d|c)?",
+"program": 11,
+"runs": [
+{
+"text": "",
+"match": [
+0,
+0
+],
+"steps": 10,
+"nfa": 8
+}
+],
+"attack": null
+},
+{
+"pattern": ".?[ab]?",
+"program": 5,
+"runs": [
+{
+"text": "",
+"match": [
+0,
+0
+],
+"steps": 7,
+"nfa": 5
+}
+],
+"attack": null
+},
+{
+"pattern": "^.*?(.)?.",
+"program": 10,
+"runs": [
+{
+"text": "11",
+"match": [
+0,
+2
+],
+"steps": 10,
+"nfa": 43
+}
+],
+"attack": null
+},
+{
+"pattern": "([ab])?",
+"program": 5,
+"runs": [
+{
+"text": "a1c12 21c",
+"match": [
+0,
+1
+],
+"steps": 5,
+"nfa": 10
+}
+],
+"attack": null
+},
+{
+"pattern": "([ab]){1,2}c{1,2}",
+"program": 11,
+"runs": [
+{
+"text": "1 11a2a",
+"match": null,
+"steps": 52,
+"nfa": 45
+}
+],
+"attack": null
+},
+{
+"pattern": "([^a]|b)+cb*?.{1,2}",
+"program": 22,
+"runs": [
+{
+"text": "c2211aca",
+"match": null,
+"steps": 159,
+"nfa": 188
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "0",
+"pump": "0b",
+"suffix": "",
+"steps": [
+234,
+566,
+1258,
+2670,
+5522,
+11254
+]
+}
+},
+{
+"pattern": "([^a]|c)*[ab]{1,2}",
+"program": 12,
+"runs": [
+{
+"text": " 21 ",
+"match": null,
+"steps": 130,
+"nfa": 75
+}
+],
+"attack": {
+"kind": "exponential",
+"prefix": "",
+"pump": "0c",
+"suffix": "",
+"steps": [
+226,
+574,
+1306,
+2806,
+5842,
+11950
+]
+}
+},
+{
+"pattern": "b*b+\\w+",
+"program": 12,
+"runs": [
+{
+"text": "2cc2ab",
+"match": null,
+"steps": 59,
+"nfa": 43
+}
+],
+"attack": null
+},
+{
+"pattern": "([ab]|c)?$",
+"program": 9,
+"runs": [
+{
+"text": "1",
+"match": [
+1,
+1
+],
+"steps": 16,
+"nfa": 19
+}
+],
+"attack": null
+},
+{
+"pattern": "\\w{1,2}([^a])[^a]*",
+"program": 10,
+"runs": [
+{
+"text": "21a",
+"match": [
+0,
+2
+],
+"steps": 14,
+"nfa": 34
+}
+],
+"attack": null
+},
+{
+"pattern": "\\w{1,2}[ab]*?[ab]$",
+"program": 9,
+"runs": [
+{
+"text": " a2b2c ",
+"match": null,
+"steps": 90,
+"nfa": 69
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "",
+"pump": "a",
+"suffix": "0",
+"steps": [
+48,
+110,
+263,
+579,
+1293,
+2904,
+6698,
+15329
+]
+}
+},
+{
+"pattern": "(b|b)[^a]?",
+"program": 9,
+"runs": [
+{
+"text": "ba  c2",
+"match": [
+0,
+1
+],
+"steps": 7,
+"nfa": 26
+}
+],
+"attack": null
+},
+{
+"pattern": "^\\d*?(c|b)*?[ab]",
+"program": 14,
+"runs": [
+{
+"text": "2bb  1",
+"match": [
+0,
+2
+],
+"steps": 16,
+"nfa": 67
+}
+],
+"attack": null
+},
+{
+"pattern": "^[ab]{1,2}(\\d|c)*",
+"program": 13,
+"runs": [
+{
+"text": "aaa2ba221",
+"match": [
+0,
+2
+],
+"steps": 14,
+"nfa": 28
+}
+],
+"attack": null
+},
+{
+"pattern": "(b)*(b|c)b{1,2}",
+"program": 15,
+"runs": [
+{
+"text": "",
+"match": null,
+"steps": 9,
+"nfa": 7
+}
+],
+"attack": null
+},
+{
+"pattern": "\\w?[^a]+",
+"program": 7,
+"runs": [
+{
+"text": "b ca",
+"match": [
+0,
+3
+],
+"steps": 12,
+"nfa": 22
+}
+],
+"attack": null
+},
+{
+"pattern": "c?b\\d{1,2}",
+"program": 7,
+"runs": [
+{
+"text": "ba112",
+"match": null,
+"steps": 33,
+"nfa": 35
+}
+],
+"attack": null
+},
+{
+"pattern": "^b?a{1,2}a+\\d",
+"program": 12,
+"runs": [
+{
+"text": "bc 2ba",
+"match": null,
+"steps": 24,
+"nfa": 21
+}
+],
+"attack": null
+},
+{
+"pattern": "(c|b)+([ab])+[ab]*c",
+"program": 27,
+"runs": [
+{
+"text": "a1cc",
+"match": null,
+"steps": 62,
+"nfa": 66
+}
+],
+"attack": {
+"kind": "polynomial",
+"prefix": "ca",
+"pump": "a",
+"suffix": "",
+"steps": [
+74,
+123,
+219,
+389,
+734,
+1454,
+3057,
+6564,
+14159
+]
+}
+},
+{
+"pattern": "\\w",
+"program": 2,
+"runs": [
+{
+"text": "1b1bb",
+"match": [
+0,
+1
+],
+"steps": 1,
+"nfa": 7
+}
+],
+"attack": null
+}
+]

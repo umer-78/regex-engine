@@ -1,14 +1,19 @@
 """The attack finder: that it finds what is there, and that what it says is true."""
 
 import itertools
+import json
 import random
 import re as stdlib
+import sys
+from pathlib import Path
 
 import pytest
 
 from regexengine import Backtracking, RegexError, StepLimit, Thompson, find_attack
 from regexengine.attack import root
 from regexengine.cli import main
+
+WEB = Path(__file__).parent / "web"
 
 EXPLODING = [
     ("(a+)+b", 2.0), ("(a|a)*b", 2.0), ("(x+x+)+y", 2.0), ("(.*)*b", 2.0), (r"(\w+\s?)*!", 2.0),
@@ -96,3 +101,10 @@ def test_command_prints_the_input_and_exits_1_only_for_an_explosion(capsys):
     assert "safe  abc" in out
     assert main(["attack", r"\s+$"]) == 0
     assert "SLOW" in capsys.readouterr().out
+
+
+def test_the_pages_answers_come_from_this_engine():
+    """tests/web/engine.json is what the JavaScript port is tested against; it must not go stale."""
+    sys.path.insert(0, str(WEB))
+    from make_fixture import build
+    assert build() == json.loads((WEB / "engine.json").read_text())
