@@ -99,3 +99,10 @@ def test_disassembly_is_readable():
     assert "char 'a'" in text
     assert "split" in text and "jump" in text and "match" in text
     assert len(text.splitlines()) == len(compile_pattern("a(b|c)*d")[0])
+
+
+def test_a_listing_keeps_one_line_per_instruction():
+    """`\\s` contains a newline, which used to be printed as one."""
+    program, _ = compile_pattern(r"\s[a-z_]")
+    assert disassemble(program).splitlines() == [
+        r"   0  class [ \t\n\r\x0c\x0b]", "   1  class [a-z_]", "   2  match"]

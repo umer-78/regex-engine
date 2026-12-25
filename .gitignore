@@ -9,3 +9,5 @@ dist/
 index/
 
 .DS_Store
+.coverage
+.mypy_cache/
