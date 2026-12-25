@@ -150,9 +150,9 @@ class Pike:
                     self.add(following, following_seen, address + 1, slots, text, position + 1)
 
             if matched is None and position < len(text):
-                start = [-1] * self.slots
-                start[0] = position + 1
-                self.add(following, following_seen, 0, start, text, position + 1)
+                fresh = [-1] * self.slots
+                fresh[0] = position + 1
+                self.add(following, following_seen, 0, fresh, text, position + 1)
 
             current = following
             if not current:

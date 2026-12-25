@@ -118,3 +118,23 @@ def test_a_disjoint_alternation_is_not_flagged():
     """`(a|b)*` looks the same and is harmless: the branches cannot both match
     the same character, so there is never a choice to un-make."""
     assert analyse("(a|b)*c") == []
+
+
+@pytest.mark.parametrize("pattern, flagged", [
+    (r"(\d|[0-5])*x", True),            # one class inside another
+    (r"(\d|[a-f])*x", False),
+    ("([^a]|b)*x", True),               # a negated class may hold anything, so it overlaps
+    ("(.|b)*x", True),
+    ("(ab|ac)*x", True),                # the same first letter, however they end
+    ("(a?b|b)*x", True),                # the optional a can be skipped
+    ("(a?b|c)*x", False),
+    ("(^a|b)*x", False),                # an anchor is not a letter
+    ("((a|b)|(c|a))*x", True),          # the overlap is one level further down
+    ("(a+|b)*x", True),
+])
+def test_compares_what_the_branches_can_start_with(pattern, flagged):
+    assert bool(analyse(pattern)) is flagged
+
+
+def test_a_finding_reads_as_one_line():
+    assert str(analyse("(a|a)*b")[0]).startswith("ambiguous alternation: two branches")

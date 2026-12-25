@@ -108,8 +108,9 @@ def analyse(pattern: str) -> list[Finding]:
                         "an unbounded repeat inside another unbounded repeat — the "
                         "number of ways to split the input between the two levels "
                         "grows exponentially"))
-                if isinstance(strip(body), Alternate):
-                    options = strip(body).options
+                choice = strip(body)
+                if isinstance(choice, Alternate):
+                    options = choice.options
                     for i, left in enumerate(options):
                         for right in options[i + 1:]:
                             if overlapping(left, right):
